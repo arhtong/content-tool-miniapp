@@ -1,0 +1,42 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/notes/list",
+    "pages/notes/edit",
+    "pages/quotes/daily",
+    "pages/random/index"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#4169E1",
+    "navigationBarTitleText": "轻内容笔记",
+    "navigationBarTextStyle": "white"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#4169E1",
+    "backgroundColor": "#ffffff",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "images/home.png",
+        "selectedIconPath": "images/home-active.png"
+      },
+      {
+        "pagePath": "pages/notes/list",
+        "text": "笔记",
+        "iconPath": "images/note.png",
+        "selectedIconPath": "images/note-active.png"
+      },
+      {
+        "pagePath": "pages/quotes/daily",
+        "text": "每日",
+        "iconPath": "images/quote.png",
+        "selectedIconPath": "images/quote-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

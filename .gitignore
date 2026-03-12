@@ -1,0 +1,35 @@
+# 微信小程序
+*.wxss
+*.wxml
+
+# 开发工具
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 临时文件
+tmp/
+temp/
+*.tmp
+
+# 测试报告
+test-report-*.json
+test-sim.js
+
+# 修复报告（可选）
+# FIX_REPORT.md
+# code-review-report.md
+
+# 压缩包
+*.tar.gz
+*.zip
+
+# 日志
+*.log
+logs/
+
+# 依赖
+node_modules/
