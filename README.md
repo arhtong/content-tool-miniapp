@@ -134,8 +134,9 @@ cat test-report-sim.json
 
 ## 📞 联系方式
 
-- 项目位置：`/home/yt/.openclaw/workspace/content-tool-miniapp/`
-- 开发者：OpenClaw Team
+- **项目地址**: `/home/yt/.openclaw/workspace/content-tool-miniapp/`
+- **开发者**: yan
+- **GitHub**: https://github.com/arhtong/content-tool-miniapp
 
 ## 📜 License
 
